@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-03T13:54:41.567Z",
+    "generatedAt": "2026-12-03T14:24:02.093Z",
     "upcomingDaysAhead": 7
   },
   "events": {
@@ -2141,16 +2141,6 @@
   ],
   "upcoming": [
     {
-      "title": "オオカミ少年カフェ「Axel Coffee」",
-      "startsAt": "2026-12-03T13:00:00.000Z",
-      "endsAt": "2026-12-03T14:00:00.000Z"
-    },
-    {
-      "title": "ガチムチオスケモ集会",
-      "startsAt": "2026-12-03T13:00:00.000Z",
-      "endsAt": "2026-12-03T14:00:00.000Z"
-    },
-    {
       "title": "Cafe&Bar Volugio",
       "startsAt": "2026-12-03T14:00:00.000Z",
       "endsAt": "2026-12-03T15:00:00.000Z"
@@ -2354,6 +2344,11 @@
       "title": "ガチムチオスケモ集会",
       "startsAt": "2026-12-10T13:00:00.000Z",
       "endsAt": "2026-12-10T14:00:00.000Z"
+    },
+    {
+      "title": "Cafe&Bar Volugio",
+      "startsAt": "2026-12-10T14:00:00.000Z",
+      "endsAt": "2026-12-10T15:00:00.000Z"
     }
   ],
   "recurrence_udon": {
