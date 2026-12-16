@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T11:53:56.946Z",
+    "generatedAt": "2026-12-16T12:24:01.843Z",
     "upcomingDaysAhead": 7
   },
   "events": {
@@ -2334,6 +2334,11 @@
       "title": "BAR loup affamé",
       "startsAt": "2026-12-22T13:00:00.000Z",
       "endsAt": "2026-12-22T14:00:00.000Z"
+    },
+    {
+      "title": "Quest Kemono Bar -爆煙-",
+      "startsAt": "2026-12-23T12:00:00.000Z",
+      "endsAt": "2026-12-23T13:00:00.000Z"
     }
   ],
   "recurrence_udon": {
