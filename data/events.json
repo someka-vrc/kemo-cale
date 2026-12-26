@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T11:53:54.186Z",
+    "generatedAt": "2026-12-26T12:23:53.663Z",
     "upcomingDaysAhead": 7
   },
   "events": {
@@ -2329,6 +2329,11 @@
       "title": "池中健康促進委員会",
       "startsAt": "2027-01-02T04:00:00.000Z",
       "endsAt": "2027-01-02T05:00:00.000Z"
+    },
+    {
+      "title": "ツクモアバターズ集会",
+      "startsAt": "2027-01-02T12:00:00.000Z",
+      "endsAt": "2027-01-02T13:00:00.000Z"
     }
   ],
   "recurrence_udon": {
