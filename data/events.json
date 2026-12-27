@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T11:53:55.171Z",
+    "generatedAt": "2026-12-27T12:23:53.743Z",
     "upcomingDaysAhead": 7
   },
   "events": {
@@ -2141,11 +2141,6 @@
   ],
   "upcoming": [
     {
-      "title": "ケモフナデ会",
-      "startsAt": "2026-12-27T11:00:00.000Z",
-      "endsAt": "2026-12-27T12:00:00.000Z"
-    },
-    {
       "title": "Quest Kemono Park",
       "startsAt": "2026-12-27T12:00:00.000Z",
       "endsAt": "2026-12-27T13:00:00.000Z"
@@ -2329,6 +2324,11 @@
       "title": "ケモフナデ会",
       "startsAt": "2027-01-03T11:00:00.000Z",
       "endsAt": "2027-01-03T12:00:00.000Z"
+    },
+    {
+      "title": "Quest Kemono Park",
+      "startsAt": "2027-01-03T12:00:00.000Z",
+      "endsAt": "2027-01-03T13:00:00.000Z"
     }
   ],
   "recurrence_udon": {
