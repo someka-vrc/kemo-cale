@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T10:53:53.840Z",
+    "generatedAt": "2026-12-27T11:23:55.208Z",
     "upcomingDaysAhead": 7
   },
   "events": {
@@ -2324,6 +2324,11 @@
       "title": "なでなで茶屋 牝獣-MESUKEMO-",
       "startsAt": "2027-01-02T13:55:00.000Z",
       "endsAt": "2027-01-02T15:15:00.000Z"
+    },
+    {
+      "title": "ケモフナデ会",
+      "startsAt": "2027-01-03T11:00:00.000Z",
+      "endsAt": "2027-01-03T12:00:00.000Z"
     }
   ],
   "recurrence_udon": {
